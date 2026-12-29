@@ -1,10 +1,16 @@
 # atlas-008-shortcircuit-xt
 
-Open-source Shortcircuit XT sampler plugin
+**Splice deck** · Cut a clip into eight playable slices.
+
+![Atlas 008 Splice deck CLAP editor with Offset, Speed, Gate and Reverse controls](docs/screenshot.png)
+
+[More in Samplers and loops](https://github.com/offlineartisan/gedk-atlas#samplers-and-loops) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [surge-synthesizer/shortcircuit-xt](https://github.com/surge-synthesizer/shortcircuit-xt) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Open-source Shortcircuit XT sampler plugin
 
 ## Download (Linux & macOS CLAP)
 
